@@ -1,0 +1,16 @@
+# Build outputs
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.lib
+*.exp
+
+# Arduino/IDE junk
+*.tmp
+*.bak
+*.swp
+
+# OS junk
+Thumbs.db
+.DS_Store
