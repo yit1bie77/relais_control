@@ -39,7 +39,7 @@ if errorlevel 1 exit /b 1
 
 echo Building with MSVC (cl.exe)...
 pushd "%ROOT%" >NUL
-cl /nologo /EHsc /std:c++17 /O2 /W4 "%SRC%" /Fe:"%OUT%" >NUL
+cl /nologo /EHsc /std:c++17 /O2 /W4 "%SRC%" /Fo:"%OBJ%" /Fe:"%OUT%" >NUL
 set "CL_RC=%errorlevel%"
 popd >NUL
 
